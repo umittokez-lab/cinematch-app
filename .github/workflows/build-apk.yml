@@ -20,6 +20,8 @@ jobs:
 
       - name: Build Android App with Webview
         uses: Android-Actions/setup-android@v3
+        with:
+          packages: 'platform-tools'   # eski 'tools' paketi artık yok, onu kurmaya çalışmasın
 
       # Gradle sürümünü sabitleme
       - name: Setup Gradle
